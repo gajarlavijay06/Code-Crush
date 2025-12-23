@@ -1,0 +1,16 @@
+{
+  "name": "code-crush",
+  
+  "version": "1.0.0",
+  "description": "Hello Coders",
+  "main": "index.js",
+  "scripts": {
+    "start" : "node src/index.js",
+    "dev" : "nodemon src/index.js"
+  },
+  "author": "Vijay",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
